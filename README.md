@@ -52,6 +52,7 @@
 | [2409-count-days-spent-together](https://github.com/dipanjan21-max/Leetcode/tree/master/2409-count-days-spent-together) |
 | [3110-score-of-a-string](https://github.com/dipanjan21-max/Leetcode/tree/master/3110-score-of-a-string) |
 | [3498-reverse-degree-of-a-string](https://github.com/dipanjan21-max/Leetcode/tree/master/3498-reverse-degree-of-a-string) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/dipanjan21-max/Leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Stack
 |  |
 | ------- |
@@ -59,6 +60,7 @@
 | [0856-score-of-parentheses](https://github.com/dipanjan21-max/Leetcode/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/dipanjan21-max/Leetcode/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/dipanjan21-max/Leetcode/tree/master/1021-remove-outermost-parentheses) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/dipanjan21-max/Leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -157,6 +159,7 @@
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/dipanjan21-max/Leetcode/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2596-check-knight-tour-configuration](https://github.com/dipanjan21-max/Leetcode/tree/master/2596-check-knight-tour-configuration) |
 | [3498-reverse-degree-of-a-string](https://github.com/dipanjan21-max/Leetcode/tree/master/3498-reverse-degree-of-a-string) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/dipanjan21-max/Leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3925-concatenate-array-with-reverse](https://github.com/dipanjan21-max/Leetcode/tree/master/3925-concatenate-array-with-reverse) |
 ## Number Theory
 |  |
