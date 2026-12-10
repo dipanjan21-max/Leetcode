@@ -20,6 +20,7 @@
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/dipanjan21-max/Leetcode/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/dipanjan21-max/Leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/dipanjan21-max/Leetcode/tree/master/2097-valid-arrangement-of-pairs) |
+| [2295-replace-elements-in-an-array](https://github.com/dipanjan21-max/Leetcode/tree/master/2295-replace-elements-in-an-array) |
 | [2596-check-knight-tour-configuration](https://github.com/dipanjan21-max/Leetcode/tree/master/2596-check-knight-tour-configuration) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/dipanjan21-max/Leetcode/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/dipanjan21-max/Leetcode/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
@@ -38,6 +39,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/dipanjan21-max/Leetcode/tree/master/0001-two-sum) |
 | [0771-jewels-and-stones](https://github.com/dipanjan21-max/Leetcode/tree/master/0771-jewels-and-stones) |
+| [2295-replace-elements-in-an-array](https://github.com/dipanjan21-max/Leetcode/tree/master/2295-replace-elements-in-an-array) |
 | [3668-restore-finishing-order](https://github.com/dipanjan21-max/Leetcode/tree/master/3668-restore-finishing-order) |
 ## String
 |  |
@@ -159,6 +161,7 @@
 |  |
 | ------- |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/dipanjan21-max/Leetcode/tree/master/2011-final-value-of-variable-after-performing-operations) |
+| [2295-replace-elements-in-an-array](https://github.com/dipanjan21-max/Leetcode/tree/master/2295-replace-elements-in-an-array) |
 | [2596-check-knight-tour-configuration](https://github.com/dipanjan21-max/Leetcode/tree/master/2596-check-knight-tour-configuration) |
 | [3498-reverse-degree-of-a-string](https://github.com/dipanjan21-max/Leetcode/tree/master/3498-reverse-degree-of-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/dipanjan21-max/Leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
